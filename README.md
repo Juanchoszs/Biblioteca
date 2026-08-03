@@ -93,3 +93,12 @@ Casos probados manualmente ejecutando el programa:
 Los archivos `.class` generados se ubican en `out/`, separados del código
 fuente en `src/`.
 # Biblioteca
+# Video de prueba funcionamiento
+
+https://github.com/user-attachments/assets/f217d00c-7445-407c-a34c-c51df2b2d906
+
+
+
+
+
+
